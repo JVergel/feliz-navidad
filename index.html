@@ -23,7 +23,7 @@
     padding: calc(var(--u) * 6); }
   #title { top: 6%; left: 0; right: 0; font-size: calc(var(--u) * 15); line-height: 1.25; color: #fee761;
     text-shadow: calc(var(--u) * 1.5) calc(var(--u) * 1.5) 0 #a22633, 0 0 calc(var(--u) * 6) rgba(11,12,42,.9); }
-  #title small { display: block; font-size: calc(var(--u) * 8); color: #ff8fb8; margin-top: calc(var(--u) * 7);
+  #title small { display: block; font-size: calc(var(--u) * 6.5); color: #ff8fb8; margin-top: calc(var(--u) * 7);
     text-shadow: calc(var(--u) * 1) calc(var(--u) * 1) 0 #0b0c2a; }
   #hud { top: calc(var(--u) * 5); left: calc(var(--u) * 6); text-align: left; font-size: calc(var(--u) * 6);
     text-shadow: calc(var(--u) * 1) calc(var(--u) * 1) 0 #0b0c2a, calc(var(--u) * -1) 0 0 #0b0c2a, 0 calc(var(--u) * -1) 0 #0b0c2a; }
@@ -36,10 +36,12 @@
   #dlg em { display: block; font-style: normal; text-align: right; color: #fee761; font-size: calc(var(--u) * 5);
     margin-top: calc(var(--u) * 6); animation: blink 1s steps(2) infinite; }
   #dlg b { color: #fee761; font-weight: normal; }
-  #msg { left: calc(var(--u) * 7); right: calc(var(--u) * 7); top: calc(var(--u) * 22); text-align: center;
+  #kit { left: calc(var(--u) * 7); right: calc(var(--u) * 7); top: calc(var(--u) * 22); color: #ff8fb8; }
+  #kit h2 { margin: 0 0 calc(var(--u) * 4); font-size: calc(var(--u) * 6.5); font-weight: normal; color: #fee761; line-height: 1.5; }
+  #msg { left: calc(var(--u) * 7); right: calc(var(--u) * 7); top: calc(var(--u) * 21); text-align: center; white-space: pre-line;
     font-size: calc(var(--u) * 5.5); padding: calc(var(--u) * 5); }
   #msg h2 { margin: 0 0 calc(var(--u) * 4); font-size: calc(var(--u) * 6.5); font-weight: normal; color: #fee761; line-height: 1.5; }
-  #msg p { margin: 0; min-height: calc(var(--u) * 44); }
+  #msg p { margin: 0; min-height: calc(var(--u) * 132); }
   #msg b { color: #ff5a6a; font-weight: normal; }
   #big { top: 6%; left: 0; right: 0; font-size: calc(var(--u) * 16); color: #fee761;
     text-shadow: calc(var(--u) * 1.5) calc(var(--u) * 1.5) 0 #a22633, 0 0 calc(var(--u) * 6) rgba(11,12,42,.9); animation: bounce .5s steps(2) infinite; }
@@ -63,13 +65,14 @@
 <div id="stage">
   <canvas id="c" width="180" height="320"></canvas>
   <div id="ui">
-    <div id="title">FELIZ<br>NAVIDAD<small>Valentina ♥</small></div>
+    <div id="title">FELIZ<br>NAVIDAD<small>para mi Valentina ♥</small></div>
     <div id="hud"></div>
     <div id="hint">cargando...</div>
     <div id="dlg" class="box"><span id="dlgT"></span><em>toca ▶</em></div>
-    <div id="msg" class="box"><h2>¡TU KIT PARA ENTRENAR EN CASA!</h2><p id="msgB"></p></div>
+    <div id="kit" class="box"><h2>¡UN KIT PARA ENTRENAR JUNTOS!</h2>Mat · Pesas · Ligas</div>
+    <div id="msg" class="box"><p id="msgB"></p></div>
     <div id="big">¡CORRE!</div>
-    <div id="sub" class="box">Tu regalo de verdad te está esperando, Valentina.<br><br>¡Ve por él! <b>♥</b></div>
+    <div id="sub" class="box">Tu regalo de verdad te está esperando, mi Valentina... y yo también.<br><br>¡Corre, ven por él! <b>♥</b></div>
     <button id="go">¡VOY POR MI REGALO!</button>
     <button id="again">↻ otra vez</button>
     <button id="mute" aria-label="sonido">♪</button>
@@ -84,16 +87,15 @@ const W = 180; let H = 320, FY = 290;
 
 /* ---------- Textos ---------- */
 const TXT = {
-  intro: '¡Feliz Navidad, <b>Valentina</b>!<br><br>Tengo un regalo para ti... bueno, en realidad son <b>tres</b>. Supera 3 retos y gana una pista por cada uno.',
-  r1: '<b>RETO 1</b><br><br>Atrapa 10 corazones y estrellas con la canasta. ¡Ojo con el carbón!',
-  c1: '<b>PISTA 1</b><br><br>Se desenrolla en el piso... y sobre él encuentras la calma. Namasté.',
-  r2: '<b>RETO 2</b><br><br>Arrastra la liga hasta la estrella y suéltala. ¡5 veces!',
-  c2: '<b>PISTA 2</b><br><br>Se estiran y se estiran... pero nunca se rompen. Como nosotros.',
-  r3: '<b>RETO 3</b><br><br>¡Muéstrame esa fuerza! Toca rápido para levantar la barra 10 veces.',
-  c3: '<b>PISTA 3</b><br><br>Pesan... pero cada día te van a pesar menos.',
-  done: '¡Lo lograste, Valentina! Ya tienes las 3 pistas.<br><br>Toca el regalo para abrirlo.',
-  kit: 'Mat · Pesas · Ligas',
-  msg: 'Te amo, meine Liebe. Para muchas más Navidades de amor con la salud al máximo.'
+  intro: '¡Feliz Navidad, <b>mi Valentina</b>! ♥<br><br>Este año tu regalo viene con juego: son <b>tres</b> sorpresas y tres retos. Yo te voy dando las pistas, mi amor.',
+  r1: '<b>RETO 1</b><br><br>Atrapa 10 corazones y estrellas, que todos son para ti. Solo esquiva el carbón, bonita.',
+  c1: '<b>PISTA 1</b><br><br>Se desenrolla en el piso y ahí cabe toda tu calma... y yo a tu ladito, respirando contigo.',
+  r2: '<b>RETO 2</b><br><br>Estira la liga hasta la estrella, 5 veces. Tú puedes, mi vida.',
+  c2: '<b>PISTA 2</b><br><br>Se estiran y se estiran, pero nunca se rompen. Igualito a lo nuestro.',
+  r3: '<b>RETO 3</b><br><br>Ahora enséñame esa fuerza que tanto me gusta: toca rápido y levanta la barra 10 veces.',
+  c3: '<b>PISTA 3</b><br><br>Pesan, sí... pero contigo todo se me hace ligero. Y cada día nos van a pesar menos.',
+  done: '¡Lo lograste, mi amor! Yo sabía que podías.<br><br>Ya tienes las 3 pistas... toca el regalo y ábrelo.',
+  msg: 'Te amo, meine Liebe.\n\nContigo todo sabe\nmejor: el café, los\ndomingos y hasta el\ndolor de piernas.\n\nQuiero muchas más\nNavidades de amor,\ncuidándonos bonito,\nriéndonos de todo\ny con la salud\nal máximo.\n\nCon todo mi corazón.'
 };
 const GOAL = 10, STRETCHES = 5, REPS = 10;
 
@@ -169,7 +171,7 @@ const player = { x: W / 2, hurt: 0, hop: 0 };
 let items = [], spawnT = 0, score = 0, won = false;
 const band = { ax: 20, x0: 62, tx: 156, x: 62, v: 0, drag: false, reps: 0 };
 let reps = 0, liftT = 9;
-let giftTaps = 0, opened = false, openT = 0, typing = null;
+let giftTaps = 0, opened = false, openT = 0, typing = null, step = 0;
 let parts = [];
 const snow = Array.from({ length: 80 }, () => ({ x: Math.random() * W, y: Math.random() * 420, v: 8 + Math.random() * 20, s: Math.random() < .25 ? 2 : 1, w: Math.random() * 6 }));
 
@@ -182,13 +184,13 @@ function hud() {
 }
 function go(s) {
   scene = s; st = 0; won = false; parts = [];
-  ['title', 'hud', 'hint', 'msg', 'big', 'sub', 'go', 'again'].forEach(id => show(id, false));
+  ['title', 'hud', 'hint', 'kit', 'msg', 'big', 'sub', 'go', 'again'].forEach(id => show(id, false));
   if (typing) { clearInterval(typing); typing = null; }
   if (s === 'title') { show('title', true); hint('toca para abrir'); }
   if (s === 'catch') { items = []; score = 0; spawnT = .5; player.x = P.x = W / 2; show('hud', true); hint('desliza para moverte'); hud(); }
   if (s === 'stretch') { band.x = band.x0; band.v = 0; band.drag = false; band.reps = 0; show('hud', true); hint('arrastra la liga'); hud(); }
   if (s === 'lift') { reps = 0; liftT = 9; show('hud', true); hint('¡toca rápido!'); hud(); }
-  if (s === 'reveal') { giftTaps = 0; opened = false; openT = 0; hint('toca el regalo'); }
+  if (s === 'reveal') { giftTaps = 0; opened = false; openT = 0; step = 0; hint('toca el regalo'); }
   if (s === 'final') { show('big', true); show('sub', true); show('again', true); }
 }
 function dialog(html, cb) {
@@ -222,17 +224,19 @@ function tap() {
   }
   if (scene === 'reveal' && !opened) {
     giftTaps++; shake = .25; sfx.knock(); burst(W / 2, H - 100, 4, 'spark');
-    if (giftTaps >= 3) { opened = true; openT = 0; hint(''); sfx.open(); burst(W / 2, H - 100, 40); setTimeout(startMsg, 2300); }
+    if (giftTaps >= 3) { opened = true; openT = 0; hint(''); sfx.open(); burst(W / 2, H - 100, 40); setTimeout(showKit, 2300); }
+    return;
   }
+  if (scene === 'reveal' && step === 1) startMsg();
 }
+function showKit() { if (scene !== 'reveal' || step) return; step = 1; show('kit', true); hint('toca para leer tu carta'); }
 function startMsg() {
-  if (scene !== 'reveal') return;
-  const el = $('msgB'); el.textContent = ''; show('msg', true); let i = 0;
-  const done = () => { el.innerHTML = `<b>${TXT.kit}</b><br><br>${TXT.msg} <b>♥</b>`; setTimeout(() => { if (scene === 'reveal') show('go', true); }, 900); };
+  if (scene !== 'reveal' || step !== 1) return; step = 2; show('kit', false); hint('');
+  const el = $('msgB'); el.textContent = ''; show('msg', true); let i = 0; sfx.clue();
   typing = setInterval(() => {
-    i++; el.innerHTML = `<b>${TXT.kit}</b><br><br>` + TXT.msg.slice(0, i); if (i % 2) beep(990, .025, 'square', .02);
-    if (i >= TXT.msg.length) { clearInterval(typing); typing = null; done(); }
-  }, 55);
+    i++; el.textContent = TXT.msg.slice(0, i); if (i % 2 && TXT.msg[i - 1] !== '\n') beep(990, .025, 'square', .02);
+    if (i >= TXT.msg.length) { clearInterval(typing); typing = null; el.innerHTML = TXT.msg + ' <b>♥</b>'; setTimeout(() => { if (scene === 'reveal') show('go', true); }, 900); }
+  }, 50);
 }
 const setP = e => { const r = C.getBoundingClientRect(); P.x = (e.clientX - r.left) / r.width * W; P.y = (e.clientY - r.top) / r.height * H; };
 stage.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; e.preventDefault(); setP(e); tap(); });
@@ -347,6 +351,7 @@ function sReveal(dt) {
       spr(n, cx + (x - cx) * e, gy - 30 + (yT - (gy - 30)) * e, k < 1 ? .4 + .6 * k : 1);
       if (k < 1 && !ITEMS[i].done) { ITEMS[i].done = true; beep(660 + i * 220, .15); }
     });
+    if (step === 2) rect('rgba(11,12,42,.74)', 0, 0, W, H);
     floatHearts(dt, 3);
   } else {
     ITEMS.forEach(it => { it.done = false; });
@@ -392,11 +397,12 @@ function frame(now) {
 function boot() {
   ready = true; go('title');
   const dbg = new URLSearchParams(location.search).get('s');
-  if (dbg) { go(dbg === 'open' ? 'reveal' : dbg);
+  if (dbg) { go(dbg === 'open' || dbg === 'letter' ? 'reveal' : dbg);
     if (dbg === 'catch') { score = 4; hud(); items = [{ x: 40, y: 90, v: 0, kind: 'heart', w: 0 }, { x: 110, y: 140, v: 0, kind: 'star', w: 0 }, { x: 140, y: 70, v: 0, kind: 'coal', w: 0 }]; spawnT = 99; }
     if (dbg === 'stretch') { band.reps = 2; band.drag = true; P.x = 118; hud(); }
     if (dbg === 'lift') { reps = 7; liftT = 0; hud(); setInterval(() => { liftT = 0; }, 100); }
-    if (dbg === 'open') { opened = true; openT = 3; hint(''); $('msgB').innerHTML = `<b>${TXT.kit}</b><br><br>${TXT.msg} <b>♥</b>`; show('msg', true); show('go', true); } }
+    if (dbg === 'open' || dbg === 'letter') { opened = true; openT = 3; showKit(); }
+    if (dbg === 'letter') { step = 2; show('kit', false); hint(''); $('msgB').innerHTML = TXT.msg + ' <b>♥</b>'; show('msg', true); show('go', true); } }
 }
 requestAnimationFrame(frame);
 })();
