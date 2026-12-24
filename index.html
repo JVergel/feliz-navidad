@@ -18,36 +18,40 @@
   #ui { position: absolute; inset: 0; font-family: 'Press Start 2P', 'Courier New', monospace; color: #fff;
     font-size: calc(var(--u) * 6); line-height: 1.6; pointer-events: none; text-align: center; }
   #ui > * { position: absolute; display: none; box-sizing: border-box; }
-  .box { background: #12123a; border: calc(var(--u) * 2) solid #fff;
+  .box { background: rgba(18,18,58,.94); border: calc(var(--u) * 2) solid #fff;
     box-shadow: 0 0 0 calc(var(--u) * 1) #0b0c2a, calc(var(--u) * 2) calc(var(--u) * 3) 0 calc(var(--u) * 1) rgba(0,0,0,.45);
     padding: calc(var(--u) * 6); }
-  #title { top: 7%; left: 0; right: 0; font-size: calc(var(--u) * 15); line-height: 1.25; color: #fee761;
-    text-shadow: calc(var(--u) * 1.5) calc(var(--u) * 1.5) 0 #a22633; }
-  #title small { display: block; font-size: calc(var(--u) * 6); color: #fff; text-shadow: none; margin-top: calc(var(--u) * 6); }
-  #title b { color: #ff7eb6; font-weight: normal; }
-  #hud { top: calc(var(--u) * 5); left: calc(var(--u) * 6); text-align: left; font-size: calc(var(--u) * 6);
+  #title { top: 6%; left: 0; right: 0; font-size: calc(var(--u) * 15); line-height: 1.25; color: #fee761;
+    text-shadow: calc(var(--u) * 1.5) calc(var(--u) * 1.5) 0 #a22633, 0 0 calc(var(--u) * 6) rgba(11,12,42,.9); }
+  #title small { display: block; font-size: calc(var(--u) * 8); color: #ff8fb8; margin-top: calc(var(--u) * 7);
     text-shadow: calc(var(--u) * 1) calc(var(--u) * 1) 0 #0b0c2a; }
+  #hud { top: calc(var(--u) * 5); left: calc(var(--u) * 6); text-align: left; font-size: calc(var(--u) * 6);
+    text-shadow: calc(var(--u) * 1) calc(var(--u) * 1) 0 #0b0c2a, calc(var(--u) * -1) 0 0 #0b0c2a, 0 calc(var(--u) * -1) 0 #0b0c2a; }
   #hud i { color: #ff5a6a; font-style: normal; }
-  #hint { bottom: calc(var(--u) * 7); left: 0; right: 0; font-size: calc(var(--u) * 5.5); color: #24245e; animation: blink 1s steps(2) infinite; }
-  #dlg { left: calc(var(--u) * 7); right: calc(var(--u) * 7); top: 30%; text-align: left; }
+  #hud span { color: #fee761; }
+  #hint { bottom: calc(var(--u) * 5); left: 0; right: 0; font-size: calc(var(--u) * 5.5); animation: blink 1s steps(2) infinite;
+    text-shadow: calc(var(--u) * 1) calc(var(--u) * 1) 0 #0b0c2a, calc(var(--u) * -1) calc(var(--u) * -1) 0 #0b0c2a,
+      calc(var(--u) * 1) calc(var(--u) * -1) 0 #0b0c2a, calc(var(--u) * -1) calc(var(--u) * 1) 0 #0b0c2a; }
+  #dlg { left: calc(var(--u) * 7); right: calc(var(--u) * 7); top: 26%; text-align: left; }
   #dlg em { display: block; font-style: normal; text-align: right; color: #fee761; font-size: calc(var(--u) * 5);
     margin-top: calc(var(--u) * 6); animation: blink 1s steps(2) infinite; }
   #dlg b { color: #fee761; font-weight: normal; }
-  #msg { left: calc(var(--u) * 7); right: calc(var(--u) * 7); top: calc(var(--u) * 23); text-align: center; }
-  #msg h2 { margin: 0 0 calc(var(--u) * 5); font-size: calc(var(--u) * 6.5); font-weight: normal; color: #fee761; line-height: 1.5; }
-  #msg p { margin: 0; min-height: calc(var(--u) * 48); }
+  #msg { left: calc(var(--u) * 7); right: calc(var(--u) * 7); top: calc(var(--u) * 22); text-align: center;
+    font-size: calc(var(--u) * 5.5); padding: calc(var(--u) * 5); }
+  #msg h2 { margin: 0 0 calc(var(--u) * 4); font-size: calc(var(--u) * 6.5); font-weight: normal; color: #fee761; line-height: 1.5; }
+  #msg p { margin: 0; min-height: calc(var(--u) * 44); }
   #msg b { color: #ff5a6a; font-weight: normal; }
-  #big { top: 7%; left: 0; right: 0; font-size: calc(var(--u) * 16); color: #fee761;
-    text-shadow: calc(var(--u) * 1.5) calc(var(--u) * 1.5) 0 #a22633; animation: bounce .5s steps(2) infinite; }
-  #sub { top: calc(7% + var(--u) * 30); left: calc(var(--u) * 8); right: calc(var(--u) * 8); }
+  #big { top: 6%; left: 0; right: 0; font-size: calc(var(--u) * 16); color: #fee761;
+    text-shadow: calc(var(--u) * 1.5) calc(var(--u) * 1.5) 0 #a22633, 0 0 calc(var(--u) * 6) rgba(11,12,42,.9); animation: bounce .5s steps(2) infinite; }
+  #sub { top: calc(6% + var(--u) * 30); left: calc(var(--u) * 8); right: calc(var(--u) * 8); }
   #sub b { color: #ff5a6a; font-weight: normal; }
   button { font-family: inherit; color: #fff; cursor: pointer; pointer-events: auto; touch-action: manipulation; }
-  #go { left: calc(var(--u) * 14); right: calc(var(--u) * 14); bottom: calc(var(--u) * 10);
+  #go { left: calc(var(--u) * 14); right: calc(var(--u) * 14); bottom: calc(var(--u) * 8);
     background: #e43b44; border: calc(var(--u) * 2) solid #fff; font-size: calc(var(--u) * 7); line-height: 1.5;
-    padding: calc(var(--u) * 6) calc(var(--u) * 4);
+    padding: calc(var(--u) * 5) calc(var(--u) * 4);
     box-shadow: 0 calc(var(--u) * 3) 0 #a22633, 0 0 0 calc(var(--u) * 1) #0b0c2a; animation: bounce .6s steps(2) infinite; }
   #go:active { transform: translateY(calc(var(--u) * 2)); box-shadow: 0 calc(var(--u) * 1) 0 #a22633; animation: none; }
-  #again { left: calc(var(--u) * 34); right: calc(var(--u) * 34); bottom: calc(var(--u) * 6);
+  #again { left: calc(var(--u) * 34); right: calc(var(--u) * 34); bottom: calc(var(--u) * 5);
     background: #24245e; border: calc(var(--u) * 1.5) solid #fff; font-size: calc(var(--u) * 5); padding: calc(var(--u) * 4); }
   #mute { display: block !important; top: calc(var(--u) * 3); right: calc(var(--u) * 3); width: calc(var(--u) * 16); height: calc(var(--u) * 16);
     background: rgba(18,18,58,.7); border: calc(var(--u) * 1) solid #fff; font-size: calc(var(--u) * 7); padding: 0; }
@@ -57,15 +61,15 @@
 </head>
 <body>
 <div id="stage">
-  <canvas id="c" width="144" height="256"></canvas>
+  <canvas id="c" width="180" height="320"></canvas>
   <div id="ui">
-    <div id="title">FELIZ<br>NAVIDAD<small>para <b>meine Liebe ♥</b></small></div>
+    <div id="title">FELIZ<br>NAVIDAD<small>Valentina ♥</small></div>
     <div id="hud"></div>
-    <div id="hint"></div>
+    <div id="hint">cargando...</div>
     <div id="dlg" class="box"><span id="dlgT"></span><em>toca ▶</em></div>
-    <div id="msg" class="box"><h2>¡UN KIT DE EJERCICIO EN CASA!</h2><p id="msgB"></p></div>
+    <div id="msg" class="box"><h2>¡TU KIT PARA ENTRENAR EN CASA!</h2><p id="msgB"></p></div>
     <div id="big">¡CORRE!</div>
-    <div id="sub" class="box">Tu regalo de verdad te está esperando.<br><br>¡Ve por él! <b>♥</b></div>
+    <div id="sub" class="box">Tu regalo de verdad te está esperando, Valentina.<br><br>¡Ve por él! <b>♥</b></div>
     <button id="go">¡VOY POR MI REGALO!</button>
     <button id="again">↻ otra vez</button>
     <button id="mute" aria-label="sonido">♪</button>
@@ -76,79 +80,47 @@
 'use strict';
 const $ = id => document.getElementById(id);
 const stage = $('stage'), C = $('c'), ctx = C.getContext('2d');
-const W = 144; let H = 256, GY = 212;
+const W = 180; let H = 320, FY = 290;
 
 /* ---------- Textos ---------- */
 const TXT = {
-  intro: '¡Feliz Navidad, <b>meine Liebe</b>! Tengo un regalo para ti... pero primero adivina qué es.<br><br>Atrapa corazones y estrellas para ganar pistas. ¡Ojo con el carbón!',
-  clues: [
-    '<b>PISTA 1</b><br><br>Es para los dos. Para usarlo juntos, en casa.',
-    '<b>PISTA 2</b><br><br>Te hará aún más fuerte... y eso que ya eres la más fuerte que conozco.',
-    '<b>PISTA 3</b><br><br>Pesa bastante. ¡Cuidado al levantar la caja!'
-  ],
-  lift: '<b>ÚLTIMA PRUEBA</b><br><br>¡Muéstrame esa fuerza! Toca rápido para levantar la barra 10 veces.',
-  done: '¡Qué fuerza! Creo que ya lo adivinaste...<br><br>¡Toca el regalo para abrirlo!',
-  msg: 'Te amo, meine Liebe. Para muchas más navidades de amor con la salud al máximo.'
+  intro: '¡Feliz Navidad, <b>Valentina</b>!<br><br>Tengo un regalo para ti... bueno, en realidad son <b>tres</b>. Supera 3 retos y gana una pista por cada uno.',
+  r1: '<b>RETO 1</b><br><br>Atrapa 10 corazones y estrellas con la canasta. ¡Ojo con el carbón!',
+  c1: '<b>PISTA 1</b><br><br>Se desenrolla en el piso... y sobre él encuentras la calma. Namasté.',
+  r2: '<b>RETO 2</b><br><br>Arrastra la liga hasta la estrella y suéltala. ¡5 veces!',
+  c2: '<b>PISTA 2</b><br><br>Se estiran y se estiran... pero nunca se rompen. Como nosotros.',
+  r3: '<b>RETO 3</b><br><br>¡Muéstrame esa fuerza! Toca rápido para levantar la barra 10 veces.',
+  c3: '<b>PISTA 3</b><br><br>Pesan... pero cada día te van a pesar menos.',
+  done: '¡Lo lograste, Valentina! Ya tienes las 3 pistas.<br><br>Toca el regalo para abrirlo.',
+  kit: 'Mat · Pesas · Ligas',
+  msg: 'Te amo, meine Liebe. Para muchas más Navidades de amor con la salud al máximo.'
 };
-const GOAL = 12, PER_CLUE = 4, REPS = 10;
+const GOAL = 10, STRETCHES = 5, REPS = 10;
 
-/* ---------- Paleta y sprites ---------- */
-const PAL = { k:'#1a1c2c', w:'#f4f4f4', r:'#e43b44', R:'#a22633', g:'#3e8948', G:'#265c42', l:'#63c74d', y:'#fee761',
-  o:'#f77622', s:'#f2c9a0', b:'#8b5a3c', B:'#4a2f22', p:'#ff7eb6', u:'#3b5dc9', c:'#73eff7', a:'#94b0c2', A:'#566c86', m:'#333c57', h:'#ffb3c1' };
-const spr = (rows, extra) => Object.assign({ rows, h: rows.length, w: Math.max(...rows.map(r => r.length)) }, extra);
-const GIRL = spr([
-  '...........ww...',
-  '.....rrrrrrww...',
-  '....rrrrrrrr....',
-  '...rrrrrrrrrr...',
-  '..wwwwwwwwwwww..',
-  '..bbbbbbbbbbbb..',
-  '..bssssssssssb..',
-  '..bssksssskssb..',
-  '..bspssrrsspsb..',
-  '..bbssssssssbb..',
-  '..bb.pppppp.bb..',
-  '....pppppppp....',
-  '....pppppppp....',
-  '....pppppppp....',
-  '....uuuuuuuu....',
-  '....uuu..uuu....',
-  '....uuu..uuu....',
-  '....uuu..uuu....',
-  '....www..www....'], { sleeve: PAL.p });
-const BOY = spr([
-  '...........ww...',
-  '.....rrrrrrww...',
-  '....rrrrrrrr....',
-  '...rrrrrrrrrr...',
-  '..wwwwwwwwwwww..',
-  '...BBBBBBBBBB...',
-  '...ssssssssss...',
-  '...ssksssskss...',
-  '...ssssrrssss...',
-  '....ssssssss....',
-  '.....gggggg.....',
-  '....gggggggg....',
-  '....gggggggg....',
-  '....gggggggg....',
-  '....mmmmmmmm....',
-  '....mmm..mmm....',
-  '....mmm..mmm....',
-  '....mmm..mmm....',
-  '....www..www....'], { sleeve: PAL.g });
-const HEART = spr(['.rr.rr.', 'rhrrrrr', 'rrrrrrr', '.rrrrr.', '..rrr..', '...r...']);
-const STAR = spr(['...y...', '...y...', 'yyyyyyy', '.yyyyy.', '..yyy..', '.yy.yy.', '.y...y.']);
-const COAL = spr(['..kkk..', '.kmmkk.', 'kmAmkkk', 'kmmkkkk', '.kkkkk.', '..kkk..']);
-
-function drawSpr(S, x, y, sc = 1) {
-  x = Math.round(x); y = Math.round(y);
-  for (let j = 0; j < S.h; j++) { const row = S.rows[j];
-    for (let i = 0; i < row.length; i++) { const ch = row[i]; if (ch === '.') continue;
-      ctx.fillStyle = PAL[ch]; ctx.fillRect(x + i * sc, y + j * sc, sc, sc); } }
+/* ---------- Assets ---------- */
+const NAMES = ['bg_out', 'bg_in', 'girl_basket', 'girl_down', 'girl_up', 'girl_band', 'girl_yoga', 'boy_down', 'boy_up', 'gift', 'gift_open', 'heart', 'star', 'coal', 'mat', 'dumbbells', 'bands'];
+const A = {}; let loaded = 0, ready = false;
+NAMES.forEach(n => { const im = new Image(); im.onload = im.onerror = () => { if (++loaded === NAMES.length) boot(); }; im.src = 'assets/' + n + '.png'; A[n] = im; });
+const ok = n => A[n] && A[n].naturalWidth > 0;
+function spr(n, cx, by, sx = 1, sy = sx) {
+  if (!ok(n)) return; const im = A[n], w = Math.round(im.width * sx), h = Math.round(im.height * sy);
+  ctx.drawImage(im, Math.round(cx - w / 2), Math.round(by - h), w, h);
+}
+function bg(n) {
+  const im = A[n]; if (!ok(n)) { ctx.fillStyle = '#12123a'; ctx.fillRect(0, 0, W, H); return; }
+  const y0 = H - im.height;
+  if (y0 > 0) ctx.drawImage(im, 0, 0, im.width, 1, 0, 0, W, y0);
+  ctx.drawImage(im, 0, y0);
 }
 const rect = (c, x, y, w, h) => { ctx.fillStyle = c; ctx.fillRect(Math.round(x), Math.round(y), Math.round(w), Math.round(h)); };
-function disc(cx, cy, r, c) { ctx.fillStyle = c;
+function disc(cx, cy, r, c) { ctx.fillStyle = c; cx = Math.round(cx); cy = Math.round(cy);
   for (let dy = -r; dy <= r; dy++) { const dx = Math.floor(Math.sqrt(r * r - dy * dy)); ctx.fillRect(cx - dx, cy + dy, dx * 2 + 1, 1); } }
+function rays(cx, cy, r, alpha) {
+  ctx.save(); ctx.translate(Math.round(cx), Math.round(cy)); ctx.fillStyle = `rgba(254,231,97,${alpha})`;
+  for (let i = 0; i < 8; i++) { const a = t * .7 + i * Math.PI / 4;
+    ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(Math.cos(a - .17) * r, Math.sin(a - .17) * r); ctx.lineTo(Math.cos(a + .17) * r, Math.sin(a + .17) * r); ctx.fill(); }
+  ctx.restore();
+}
 
 /* ---------- Audio (chiptune) ---------- */
 let AC = null, muted = false;
@@ -156,18 +128,19 @@ function initAudio() {
   if (AC) { if (AC.state === 'suspended') AC.resume(); return; }
   try { AC = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { AC = null; }
 }
-function beep(f, d, type = 'square', v = 0.06, delay = 0) {
+function beep(f, d, type = 'square', v = 0.06, delay = 0, f2 = 0) {
   if (!AC || muted) return;
-  const t = AC.currentTime + Math.max(0, delay), o = AC.createOscillator(), g = AC.createGain();
-  o.type = type; o.frequency.value = f;
-  g.gain.setValueAtTime(v, t); g.gain.exponentialRampToValueAtTime(0.0008, t + d);
-  o.connect(g); g.connect(AC.destination); o.start(t); o.stop(t + d + 0.03);
+  const t0 = AC.currentTime + Math.max(0, delay), o = AC.createOscillator(), g = AC.createGain();
+  o.type = type; o.frequency.setValueAtTime(f, t0); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t0 + d);
+  g.gain.setValueAtTime(v, t0); g.gain.exponentialRampToValueAtTime(0.0008, t0 + d);
+  o.connect(g); g.connect(AC.destination); o.start(t0); o.stop(t0 + d + 0.03);
 }
 const sfx = {
   pick: () => { beep(880, .08); beep(1320, .12, 'square', .06, .06); },
   bad: () => beep(130, .3, 'sawtooth', .08),
   clue: () => [523, 659, 784, 1047].forEach((f, i) => beep(f, .16, 'square', .06, i * .09)),
   lift: n => beep(196 + n * 36, .12, 'square', .07),
+  boing: () => beep(180, .35, 'triangle', .16, 0, 720),
   knock: () => beep(160, .1, 'triangle', .15),
   open: () => [523, 659, 784, 1047, 1319, 1568].forEach((f, i) => beep(f, .25, 'square', .06, i * .1))
 };
@@ -189,30 +162,34 @@ function music() {
 document.addEventListener('visibilitychange', () => { if (AC) document.hidden ? AC.suspend() : AC.resume(); });
 
 /* ---------- Estado ---------- */
-let scene = 'title', t = 0, st = 0, shake = 0;
+let scene = 'load', t = 0, st = 0, shake = 0;
 let dlgOpen = false, dlgAt = 0, dlgCb = null;
-const player = { x: W / 2, tx: W / 2, hurt: 0 };
-let items = [], spawnT = 0, score = 0, clueIdx = 0;
+const P = { x: W / 2, y: 0 };
+const player = { x: W / 2, hurt: 0, hop: 0 };
+let items = [], spawnT = 0, score = 0, won = false;
+const band = { ax: 20, x0: 62, tx: 156, x: 62, v: 0, drag: false, reps: 0 };
 let reps = 0, liftT = 9;
 let giftTaps = 0, opened = false, openT = 0, typing = null;
 let parts = [];
-const snow = Array.from({ length: 70 }, () => ({ x: Math.random() * W, y: Math.random() * 340, v: 8 + Math.random() * 18, s: Math.random() < .25 ? 2 : 1, w: Math.random() * 6 }));
-const stars = Array.from({ length: 45 }, () => ({ x: Math.random() * W | 0, y: Math.random(), p: Math.random() * 6 }));
+const snow = Array.from({ length: 80 }, () => ({ x: Math.random() * W, y: Math.random() * 420, v: 8 + Math.random() * 20, s: Math.random() < .25 ? 2 : 1, w: Math.random() * 6 }));
 
 const show = (id, on) => { $(id).style.display = on ? 'block' : 'none'; };
+function hint(s) { $('hint').textContent = s; show('hint', !!s); }
+function hud() {
+  const n = scene === 'catch' ? 1 : scene === 'stretch' ? 2 : 3;
+  const c = scene === 'catch' ? `<i>♥</i> ${score}/${GOAL}` : scene === 'stretch' ? `LIGA ${band.reps}/${STRETCHES}` : `REPS ${reps}/${REPS}`;
+  $('hud').innerHTML = `<span>RETO ${n}/3</span><br>${c}`;
+}
 function go(s) {
-  scene = s; st = 0;
+  scene = s; st = 0; won = false; parts = [];
   ['title', 'hud', 'hint', 'msg', 'big', 'sub', 'go', 'again'].forEach(id => show(id, false));
   if (typing) { clearInterval(typing); typing = null; }
   if (s === 'title') { show('title', true); hint('toca para abrir'); }
-  if (s === 'catch') { items = []; score = 0; clueIdx = 0; spawnT = .5; player.x = player.tx = W / 2; show('hud', true); hint('desliza para moverte'); hud(); }
+  if (s === 'catch') { items = []; score = 0; spawnT = .5; player.x = P.x = W / 2; show('hud', true); hint('desliza para moverte'); hud(); }
+  if (s === 'stretch') { band.x = band.x0; band.v = 0; band.drag = false; band.reps = 0; show('hud', true); hint('arrastra la liga'); hud(); }
   if (s === 'lift') { reps = 0; liftT = 9; show('hud', true); hint('¡toca rápido!'); hud(); }
-  if (s === 'reveal') { giftTaps = 0; opened = false; openT = 0; parts = []; hint('toca el regalo'); }
+  if (s === 'reveal') { giftTaps = 0; opened = false; openT = 0; hint('toca el regalo'); }
   if (s === 'final') { show('big', true); show('sub', true); show('again', true); }
-}
-function hint(s) { $('hint').textContent = s; show('hint', !!s); }
-function hud() {
-  $('hud').innerHTML = scene === 'catch' ? `<i>♥</i> ${score}/${GOAL}<br>PISTAS ${clueIdx}/3` : `REPS ${reps}/${REPS}`;
 }
 function dialog(html, cb) {
   $('dlgT').innerHTML = html; show('dlg', true); dlgOpen = true; dlgAt = performance.now(); dlgCb = cb || null; sfx.clue();
@@ -223,39 +200,48 @@ function closeDialog() {
   const cb = dlgCb; dlgCb = null; if (cb) cb();
 }
 function burst(x, y, n, kind) {
-  for (let i = 0; i < n; i++) { const a = Math.random() * Math.PI * 2, v = 20 + Math.random() * 60;
-    parts.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 30, life: .6 + Math.random() * .8, kind: kind || (Math.random() < .5 ? 'heart' : 'spark'),
-      col: [PAL.y, PAL.w, PAL.p, PAL.c][Math.random() * 4 | 0] }); }
+  for (let i = 0; i < n; i++) { const a = Math.random() * Math.PI * 2, v = 20 + Math.random() * 70;
+    parts.push({ x, y, vx: Math.cos(a) * v, vy: Math.sin(a) * v - 30, life: .6 + Math.random() * .8, kind: kind || (Math.random() < .4 ? 'heart' : 'spark'),
+      col: ['#fee761', '#ffffff', '#ff8fb8', '#73eff7'][Math.random() * 4 | 0] }); }
+}
+function win(clue, nextIntro, next) {
+  if (won) return; won = true; hint('');
+  setTimeout(() => { burst(W / 2, H * .45, 30); dialog(clue, () => dialog(nextIntro, () => go(next))); }, 650);
 }
 
 /* ---------- Entrada ---------- */
-function tap(x, y) {
+function tap() {
   initAudio();
+  if (!ready) return;
   if (dlgOpen) return closeDialog();
-  if (scene === 'title') { beep(660, .08); return dialog(TXT.intro, () => go('catch')); }
+  if (scene === 'title') { beep(660, .08); return dialog(TXT.intro, () => dialog(TXT.r1, () => go('catch'))); }
+  if (scene === 'stretch' && !won && Math.abs(P.x - band.x) < 34 && Math.abs(P.y - bandY()) < 46) { band.drag = true; band.v = 0; }
   if (scene === 'lift' && reps < REPS) {
-    reps++; liftT = 0; sfx.lift(reps); hud(); burst(W / 2, GY - 80, 3, 'spark');
-    if (reps >= REPS) setTimeout(() => { burst(W / 2, GY - 70, 26); dialog(TXT.done, () => go('reveal')); }, 600);
+    reps++; liftT = 0; sfx.lift(reps); hud(); burst(W / 2, FY - 96, 3, 'spark');
+    if (reps >= REPS) win(TXT.c3, TXT.done, 'reveal');
   }
   if (scene === 'reveal' && !opened) {
-    giftTaps++; shake = .25; sfx.knock(); burst(W / 2, GY - 30, 4, 'spark');
-    if (giftTaps >= 3) { opened = true; openT = 0; hint(''); sfx.open(); burst(W / 2, GY - 40, 40); setTimeout(startMsg, 1500); }
+    giftTaps++; shake = .25; sfx.knock(); burst(W / 2, H - 100, 4, 'spark');
+    if (giftTaps >= 3) { opened = true; openT = 0; hint(''); sfx.open(); burst(W / 2, H - 100, 40); setTimeout(startMsg, 2300); }
   }
 }
 function startMsg() {
   if (scene !== 'reveal') return;
   const el = $('msgB'); el.textContent = ''; show('msg', true); let i = 0;
+  const done = () => { el.innerHTML = `<b>${TXT.kit}</b><br><br>${TXT.msg} <b>♥</b>`; setTimeout(() => { if (scene === 'reveal') show('go', true); }, 900); };
   typing = setInterval(() => {
-    i++; el.textContent = TXT.msg.slice(0, i); if (i % 2) beep(990, .025, 'square', .02);
-    if (i >= TXT.msg.length) { clearInterval(typing); typing = null; el.innerHTML = TXT.msg + ' <b>♥</b>'; setTimeout(() => { if (scene === 'reveal') show('go', true); }, 900); }
+    i++; el.innerHTML = `<b>${TXT.kit}</b><br><br>` + TXT.msg.slice(0, i); if (i % 2) beep(990, .025, 'square', .02);
+    if (i >= TXT.msg.length) { clearInterval(typing); typing = null; done(); }
   }, 55);
 }
-const toX = e => { const r = C.getBoundingClientRect(); return (e.clientX - r.left) / r.width * W; };
-stage.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; e.preventDefault(); player.tx = toX(e); tap(); });
-stage.addEventListener('pointermove', e => { if (e.pointerType === 'mouse' || e.buttons || e.pressure > 0) player.tx = toX(e); });
+const setP = e => { const r = C.getBoundingClientRect(); P.x = (e.clientX - r.left) / r.width * W; P.y = (e.clientY - r.top) / r.height * H; };
+stage.addEventListener('pointerdown', e => { if (e.target.closest('button')) return; e.preventDefault(); setP(e); tap(); });
+stage.addEventListener('pointermove', e => { if (e.pointerType === 'mouse' || e.buttons || e.pressure > 0) setP(e); });
+const release = () => { band.drag = false; };
+addEventListener('pointerup', release); addEventListener('pointercancel', release);
 addEventListener('keydown', e => {
-  if (e.key === 'ArrowLeft') player.tx = Math.max(12, player.tx - 16);
-  else if (e.key === 'ArrowRight') player.tx = Math.min(W - 12, player.tx + 16);
+  if (e.key === 'ArrowLeft') P.x = Math.max(12, P.x - 18);
+  else if (e.key === 'ArrowRight') P.x = Math.min(W - 12, P.x + 18);
   else if (e.key === ' ' || e.key === 'Enter') { e.preventDefault(); tap(); }
 });
 $('go').addEventListener('click', () => { initAudio(); sfx.clue(); go('final'); });
@@ -263,145 +249,128 @@ $('again').addEventListener('click', () => { initAudio(); go('title'); });
 $('mute').addEventListener('click', () => { initAudio(); muted = !muted; $('mute').textContent = muted ? '×' : '♪'; });
 document.addEventListener('contextmenu', e => e.preventDefault());
 
-/* ---------- Dibujo ---------- */
-function bg() {
-  const bands = ['#0b0c2a', '#11123a', '#18194a', '#21225c', '#2b2c70'], bh = Math.ceil(GY / bands.length);
-  bands.forEach((c, i) => rect(c, 0, i * bh, W, bh + 1));
-  for (const s of stars) { if (Math.sin(t * 2 + s.p) > -.4) rect(Math.sin(t * 2 + s.p) > .7 ? '#fff' : '#8f9bd6', s.x, s.y * (GY - 50), 1, 1); }
-  if (scene !== 'title' && scene !== 'final') { disc(116, 38, 10, '#fdf6d0'); disc(112, 35, 2, '#e6ddb0'); disc(119, 42, 1, '#e6ddb0'); }
-  for (let x = 0; x < W; x++) { const h = 16 + Math.sin(x / 19) * 7 + Math.sin(x / 7 + 2) * 2; rect('#3a4a8c', x, GY - h, 1, h); }
-  for (let x = 0; x < W; x++) { const h = 6 + Math.sin(x / 13 + 4) * 4; rect('#56689f', x, GY - h, 1, h); }
-  rect('#dfe9ff', 0, GY, W, H - GY); rect('#ffffff', 0, GY, W, 2);
-  for (let i = 0; i < 26; i++) rect('#c3d2f0', (i * 37) % W, GY + 6 + (i * 23) % Math.max(1, H - GY - 8), 3, 1);
-}
-const LIGHTS = [[-7, -3], [0, -5], [6, -3], [-5, -12], [4, -13], [-2, -21], [3, -22], [0, -26], [-10, -1], [9, -1], [1, -16]];
-function tree(cx, by, sc) {
-  rect('#5a3a28', cx - 2 * sc, by - 4 * sc, 4 * sc, 4 * sc);
-  const base = by - 4 * sc;
-  [[12, 12, 13], [21, 11, 10], [29, 10, 7]].forEach(([top, th, hw]) => {
-    const rows = th * sc, y0 = base - top * sc;
-    for (let r = 0; r < rows; r++) { const half = Math.round(2 + (hw * sc - 2) * r / (rows - 1));
-      rect(PAL.G, cx - half, y0 + r, half * 2, 1); rect(PAL.g, cx - half, y0 + r, Math.round(half * .7), 1);
-      if (r >= rows - sc) rect('#eef4ff', cx - half, y0 + r, half * 2, 1); }
-  });
-  LIGHTS.forEach(([x, y], i) => { const on = Math.floor(t * 2.5 + i) % 3;
-    rect([PAL.y, PAL.r, PAL.c][(i + (on ? 0 : 1)) % 3], cx + x * sc, base + y * sc, sc, sc); if (!on) rect('#fff', cx + x * sc, base + y * sc, 1, 1); });
-  const sy = base - 29 * sc - 3 * sc; rect(PAL.y, cx - sc, sy, 2 * sc, 4 * sc); rect(PAL.y, cx - 2 * sc, sy + sc, 4 * sc, 2 * sc);
-}
-function gift(cx, by, w, h, lidUp, col, col2, rib) {
-  const x = Math.round(cx - w / 2), lh = Math.round(h / 4);
-  rect(col, x, by - h, w, h); rect(col2, x + w - Math.round(w / 5), by - h, Math.round(w / 5), h);
-  rect(rib, cx - Math.round(w / 10), by - h, Math.round(w / 5), h);
-  const ly = by - h - lh - lidUp;
-  rect(col2, x - 2, ly + lh - 1, w + 4, 1); rect(col, x - 2, ly, w + 4, lh - 1); rect(rib, cx - Math.round(w / 10), ly, Math.round(w / 5), lh);
-  const br = Math.max(2, Math.round(w / 9)); disc(cx - br, ly - br + 1, br, rib); disc(cx + br, ly - br + 1, br, rib); rect(col2, cx - 1, ly - br, 2, br);
-}
-function dumbbell(cx, cy, s) {
-  rect(PAL.a, cx - 9 * s, cy - s, 18 * s, 2 * s); rect('#c9d6e2', cx - 6 * s, cy - s, 12 * s, Math.max(1, s / 2));
-  for (const d of [-1, 1]) {
-    const bx = d < 0 ? cx - 9 * s : cx + 6 * s, sx = d < 0 ? cx - 11 * s : cx + 9 * s;
-    rect(PAL.m, bx, cy - 5 * s, 3 * s, 10 * s); rect(PAL.A, bx, cy - 5 * s, 3 * s, s);
-    rect(PAL.A, sx, cy - 3 * s, 2 * s, 6 * s); rect(PAL.a, sx, cy - 3 * s, 2 * s, s);
-  }
-}
-function drawChar(S, cx, by, sc, mode, pL, pR, gear) {
-  const x = Math.round(cx - 8 * sc), y = Math.round(by - S.h * sc);
-  if (mode === 'down') {
-    for (const c of [2, 12]) { rect(S.sleeve, x + c * sc, y + 11 * sc, 2 * sc, 2 * sc); rect(PAL.s, x + c * sc, y + 13 * sc, 2 * sc, 3 * sc); }
-    return drawSpr(S, x, y, sc);
-  }
-  drawSpr(S, x, y, sc);
-  const bot = y + 13 * sc, tops = [pL, pR].map(p => Math.round(y + (10 - 12 * p) * sc));
-  [0, 14].forEach((c, i) => {
-    rect(S.sleeve, x + (i ? 12 : 0) * sc, y + 11 * sc, 4 * sc, 2 * sc);
-    rect(PAL.s, x + c * sc, tops[i], 2 * sc, Math.max(0, bot - 2 * sc - tops[i]));
-    if (gear === 'db') { const hx = x + c * sc; rect(PAL.a, hx - sc, tops[i], 4 * sc, sc);
-      rect(PAL.m, hx - 2 * sc, tops[i] - sc, sc, 3 * sc); rect(PAL.m, hx + 3 * sc, tops[i] - sc, sc, 3 * sc); }
-  });
-  if (gear === 'bar') { const ty = tops[0];
-    rect(PAL.a, x - 4 * sc, ty, 24 * sc, sc);
-    rect(PAL.m, x - 6 * sc, ty - 3 * sc, 2 * sc, 7 * sc); rect(PAL.A, x - 8 * sc, ty - 2 * sc, 2 * sc, 5 * sc);
-    rect(PAL.m, x + 20 * sc, ty - 3 * sc, 2 * sc, 7 * sc); rect(PAL.A, x + 22 * sc, ty - 2 * sc, 2 * sc, 5 * sc); }
-}
+/* ---------- Partículas ---------- */
 function drawParts(dt) {
   parts = parts.filter(p => (p.life -= dt) > 0);
-  for (const p of parts) { p.x += p.vx * dt; p.y += p.vy * dt; p.vy += 90 * dt;
-    if (p.kind === 'heart') drawSpr(HEART, p.x - 3, p.y - 3, 1); else rect(p.col, p.x, p.y, 2, 2); }
+  for (const p of parts) { p.x += p.vx * dt; p.y += p.vy * dt; p.vy += (p.float ? 0 : 90) * dt;
+    if (p.kind === 'heart' && ok('heart')) spr('heart', p.x, p.y + 4, p.float ? .75 : .5); else rect(p.col || '#fee761', p.x, p.y, 2, 2); }
 }
-function drawSnow(dt) {
-  for (const f of snow) { f.y += f.v * dt; f.x += Math.sin(t + f.w) * 6 * dt;
+function floatHearts(dt, rate) {
+  if (Math.random() < dt * rate) parts.push({ x: 20 + Math.random() * (W - 40), y: FY - 40, vx: 0, vy: -40 - Math.random() * 25, life: 2, kind: 'heart', float: true });
+}
+function drawSnow(dt, n) {
+  for (let i = 0; i < n; i++) { const f = snow[i]; f.y += f.v * dt; f.x += Math.sin(t + f.w) * 6 * dt;
     if (f.y > H) { f.y = -2; f.x = Math.random() * W; } rect('#fff', f.x, f.y, f.s, f.s); }
 }
 
 /* ---------- Escenas ---------- */
-function sTitle() {
-  tree(W / 2, GY + 4, 3);
-  gift(40, GY + 12, 22, 16, 0, PAL.r, PAL.R, PAL.y); gift(104, GY + 14, 18, 20, 0, PAL.u, '#29366f', PAL.w);
-  gift(70, GY + 18, 26, 14, 0, PAL.p, '#c2528a', PAL.w);
+function sTitle(dt) {
+  bg('bg_out');
+  rays(W / 2, FY - 26, 70, .10 + Math.sin(t * 2) * .04);
+  const b = Math.abs(Math.sin(t * 3)) * 4;
+  spr('gift', W / 2, FY + 4 - b, 1 + (b < .6 ? .06 : 0), 1 - (b < .6 ? .06 : 0));
+  if (Math.random() < dt * 4) parts.push({ x: W / 2 - 30 + Math.random() * 60, y: FY - 20 - Math.random() * 40, vx: 0, vy: -12, life: .7, kind: 'spark', float: true, col: '#fee761' });
 }
 function sCatch(dt) {
-  tree(22, GY + 2, 2);
-  const paused = dlgOpen;
-  if (!paused) {
-    player.x += (Math.max(14, Math.min(W - 14, player.tx)) - player.x) * Math.min(1, dt * 14); player.hurt = Math.max(0, player.hurt - dt);
-    if ((spawnT -= dt) <= 0) { spawnT = .5 + Math.random() * .35; const r = Math.random();
-      items.push({ x: 10 + Math.random() * (W - 20), y: -8, v: 58 + Math.random() * 30 + score * 2.5, kind: r < .55 ? 'heart' : r < .78 ? 'star' : 'coal', w: Math.random() * 6 }); }
-    const py = GY + 6 - 38;
+  bg('bg_out');
+  const gh = ok('girl_basket') ? A.girl_basket.height : 70, gw = ok('girl_basket') ? A.girl_basket.width : 40, feet = FY + 8, top = feet - gh;
+  if (!dlgOpen && !won) {
+    player.x += (Math.max(gw / 2, Math.min(W - gw / 2, P.x)) - player.x) * Math.min(1, dt * 14);
+    player.hurt = Math.max(0, player.hurt - dt); player.hop = Math.max(0, player.hop - dt);
+    if ((spawnT -= dt) <= 0) { spawnT = .48 + Math.random() * .35; const r = Math.random();
+      items.push({ x: 12 + Math.random() * (W - 24), y: -10, v: 70 + Math.random() * 36 + score * 3, kind: r < .52 ? 'heart' : r < .76 ? 'star' : 'coal', w: Math.random() * 6 }); }
     items = items.filter(it => {
-      it.y += it.v * dt; it.x += Math.sin(t * 2 + it.w) * 10 * dt;
-      if (Math.abs(it.x - player.x) < 17 && it.y > py - 10 && it.y < py + 14) {
-        if (it.kind === 'coal') { score = Math.max(clueIdx * PER_CLUE, score - 1); shake = .3; player.hurt = .5; sfx.bad(); burst(it.x, it.y, 6, 'spark'); }
-        else { score++; sfx.pick(); burst(it.x, it.y, 5, it.kind === 'heart' ? 'heart' : 'spark'); }
+      it.y += it.v * dt; it.x += Math.sin(t * 2 + it.w) * 12 * dt;
+      if (Math.abs(it.x - player.x) < gw / 2 + 2 && it.y > top - 4 && it.y < top + gh * .45) {
+        if (it.kind === 'coal') { score = Math.max(0, score - 1); shake = .3; player.hurt = .5; sfx.bad(); burst(it.x, it.y, 6, 'spark'); }
+        else { score++; player.hop = .15; sfx.pick(); burst(it.x, it.y, 5, it.kind === 'heart' ? 'heart' : 'spark'); }
         hud();
-        if (score >= (clueIdx + 1) * PER_CLUE) { const i = clueIdx++; items = []; hud();
-          dialog(TXT.clues[i], clueIdx >= 3 ? () => dialog(TXT.lift, () => go('lift')) : null); }
+        if (score >= GOAL) { items = []; win(TXT.c1, TXT.r2, 'stretch'); }
         return false;
       }
-      return it.y < GY + 8;
+      return it.y < FY + 14;
     });
   }
-  for (const it of items) drawSpr(it.kind === 'heart' ? HEART : it.kind === 'star' ? STAR : COAL, it.x - 7, it.y - 6, 2);
-  if (!(player.hurt > 0 && Math.floor(t * 16) % 2)) drawChar(GIRL, player.x, GY + 6, 2, 'up', .85, .85);
+  for (const it of items) spr(it.kind, it.x, it.y + 8);
+  if (!(player.hurt > 0 && Math.floor(t * 16) % 2)) spr('girl_basket', player.x, feet - (player.hop > 0 ? 3 : 0));
+}
+const bandY = () => Math.round(H * .43);
+function sStretch(dt) {
+  bg('bg_in');
+  const y = bandY(), b = band;
+  if (!dlgOpen && !won) {
+    if (b.drag) {
+      b.x = Math.max(b.x0 - 6, Math.min(b.tx + 2, P.x));
+      if (b.x >= b.tx) { b.drag = false; b.reps++; b.v = -900; sfx.boing(); shake = .2; burst(b.tx, y, 10); hud();
+        if (b.reps >= STRETCHES) win(TXT.c2, TXT.r3, 'lift'); }
+    }
+  }
+  if (!b.drag) { b.v += (b.x0 - b.x) * 260 * dt; b.v *= Math.pow(.012, dt); b.x += b.v * dt; if (b.x < b.ax + 8) { b.x = b.ax + 8; b.v = Math.abs(b.v) * .5; } }
+  const k = Math.max(0, Math.min(1, (b.x - b.x0) / (b.tx - b.x0)));
+  // guía y meta
+  for (let x = b.x0 + 14; x < b.tx - 10; x += 8) rect('rgba(255,255,255,.35)', x, y, 4, 1);
+  rays(b.tx, y, 20, .25); spr('star', b.tx, y + 9 + Math.sin(t * 6) * 1.5, 1.25);
+  // poste
+  rect('#1a1c2c', b.ax - 5, y - 22, 10, 44); rect('#8b5a3c', b.ax - 4, y - 21, 8, 42); rect('#c98f5a', b.ax - 4, y - 21, 2, 42);
+  // liga (lazo): más delgada y tensa al estirar
+  const gap = Math.round(10 - 7 * k), th = k > .6 ? 3 : 4, col = k > .8 ? '#ff5a6a' : '#e43b44', wob = b.drag ? 0 : Math.sin(t * 40) * Math.min(3, Math.abs(b.v) / 120);
+  const x1 = b.ax + 3, len = Math.max(2, b.x - x1);
+  rect('#1a1c2c', x1, y - gap - th + wob - 1, len, th + 2); rect('#1a1c2c', x1, y + gap - wob - 1, len, th + 2);
+  rect(col, x1, y - gap - th + wob, len, th); rect(col, x1, y + gap - wob, len, th); rect('#ff9aa2', x1, y - gap - th + wob, len, 1);
+  // agarre
+  disc(b.x, y, 13, '#1a1c2c'); disc(b.x, y, 11, '#fee761'); disc(b.x, y, 5, '#f77622'); rect('#fff', b.x - 5, y - 5, 2, 2);
+  if (!b.drag && !won && !dlgOpen && Math.abs(b.v) < 20) { const a = (t * 1.2) % 1; rect('rgba(255,255,255,' + (1 - a) + ')', b.x + 14 + a * 26, y - 1, 6, 3); }
+  // Valentina estirando
+  spr('girl_band', W / 2, FY + 8, 1 + k * .12, 1 - k * .05);
 }
 function sLift(dt) {
-  tree(118, GY + 2, 2);
-  liftT += dt; const p = liftT < .4 ? Math.sin(Math.PI * liftT / .4) : 0;
-  drawChar(GIRL, W / 2, GY + 10, 3, 'up', p, p, 'bar');
-  for (let i = 0; i < REPS; i++) rect(i < reps ? PAL.y : '#24245e', 12 + i * 12, GY - 118, 10, 4);
-  rect('#fff', 11, GY - 119, 122, 1); rect('#fff', 11, GY - 114, 122, 1);
+  bg('bg_in');
+  liftT += dt; const up = liftT < .24;
+  spr(up ? 'girl_up' : 'girl_down', W / 2, FY + 8 - (up ? 2 : 0));
+  const bw = 12, x0 = (W - REPS * bw) / 2, y = Math.round(H * .36);
+  rect('#1a1c2c', x0 - 3, y - 3, REPS * bw + 4, 12); rect('#fff', x0 - 2, y - 2, REPS * bw + 2, 10); rect('#24245e', x0 - 1, y - 1, REPS * bw, 8);
+  for (let i = 0; i < reps; i++) rect(i >= REPS - 3 ? '#e43b44' : '#fee761', x0 + i * bw, y, bw - 2, 6);
 }
+const ITEMS = [['mat', 36, 0], ['dumbbells', 90, -16], ['bands', 144, 0]];
+const backOut = k => { const c = 1.9; return 1 + (c + 1) * Math.pow(k - 1, 3) + c * Math.pow(k - 1, 2); };
 function sReveal(dt) {
-  const cx = W / 2, by = GY + 14;
-  tree(22, GY + 2, 2); tree(124, GY + 2, 2);
+  bg('bg_in');
+  const gy = H - 62, cx = W / 2;
   if (opened) {
-    openT += dt; const k = Math.min(1, openT / 1.3), e = 1 - Math.pow(1 - k, 3), dy = by - 34 - e * Math.min(62, GY - 160);
-    ctx.save(); ctx.translate(cx, dy);
-    for (let i = 0; i < 8; i++) { const a = t * .7 + i * Math.PI / 4; ctx.fillStyle = `rgba(254,231,97,${.22 * k})`;
-      ctx.beginPath(); ctx.moveTo(0, 0); ctx.lineTo(Math.cos(a - .16) * 70, Math.sin(a - .16) * 70); ctx.lineTo(Math.cos(a + .16) * 70, Math.sin(a + .16) * 70); ctx.fill(); }
-    ctx.restore();
-    dumbbell(cx, Math.round(dy + Math.sin(t * 3) * 2 * k), 3);
-    gift(cx, by, 50, 38, Math.round(openT * 260), PAL.r, PAL.R, PAL.y);
-    if (Math.random() < dt * 5) parts.push({ x: 20 + Math.random() * 104, y: GY - 20, vx: 0, vy: -50 - Math.random() * 30, life: 1.6, kind: 'heart' });
+    openT += dt;
+    rays(cx, gy - 40, 110, Math.min(.2, openT * .2));
+    spr('gift_open', cx, gy);
+    ITEMS.forEach(([n, x, dy], i) => {
+      const k = Math.max(0, Math.min(1, (openT - .25 - i * .35) / .7)); if (k <= 0) return;
+      const e = backOut(k), yT = gy - 84 + dy + Math.sin(t * 3 + i * 2) * 2 * k;
+      rays(cx + (x - cx) * e, gy - 30 + (yT - 16 - (gy - 30)) * e, 26, .22 * k);
+      spr(n, cx + (x - cx) * e, gy - 30 + (yT - (gy - 30)) * e, k < 1 ? .4 + .6 * k : 1);
+      if (k < 1 && !ITEMS[i].done) { ITEMS[i].done = true; beep(660 + i * 220, .15); }
+    });
+    floatHearts(dt, 3);
   } else {
-    const j = shake > 0 ? Math.round(Math.sin(t * 60) * 3) : Math.round(Math.sin(t * 4) * 1.2);
-    gift(cx + j, by - Math.abs(Math.round(Math.sin(t * 4) * 2)), 50, 38, 0, PAL.r, PAL.R, PAL.y);
+    ITEMS.forEach(it => { it.done = false; });
+    const j = shake > 0 ? Math.round(Math.sin(t * 60) * 3) : 0, b = Math.abs(Math.sin(t * 3)) * 3;
+    rays(cx, gy - 26, 60, .12);
+    spr('gift', cx + j, gy - b);
   }
 }
 function sFinal(dt) {
-  tree(W / 2, GY + 2, 3);
-  gift(W / 2, GY + 16, 22, 16, 0, PAL.r, PAL.R, PAL.y);
-  const a = (Math.sin(t * 5) + 1) / 2, b = (Math.sin(t * 5 + Math.PI) + 1) / 2;
-  drawChar(GIRL, 30, GY + 14, 2, 'up', a, b, 'db'); drawChar(BOY, 114, GY + 14, 2, 'up', b, a, 'db');
-  if (Math.random() < dt * 3) parts.push({ x: 20 + Math.random() * 104, y: GY - 30, vx: 0, vy: -45 - Math.random() * 25, life: 1.8, kind: 'heart' });
+  bg('bg_in');
+  rays(W / 2, FY - 30, 90, .1);
+  const pose = ['girl_up', 'girl_band', 'girl_yoga'][Math.floor(t / 2.2) % 3], beat = Math.floor(t * 3) % 2;
+  spr(beat ? 'boy_down' : 'boy_up', 132, FY - 6);
+  spr(pose === 'girl_up' && beat ? 'girl_down' : pose, 52, FY - 6 - (pose === 'girl_yoga' ? 0 : beat));
+  floatHearts(dt, 3.5);
 }
 
 /* ---------- Bucle ---------- */
 function layout() {
   const vw = innerWidth, vh = innerHeight; let sw, sh;
-  if (vh / vw >= 16 / 9) { H = Math.min(Math.round(W * vh / vw), 336); sw = vw; sh = vw * H / W; }
-  else { H = 256; sh = vh; sw = vh * W / H; }
-  GY = H - 46; C.width = W; C.height = H;
-  stage.style.width = sw + 'px'; stage.style.height = sh + 'px'; stage.style.setProperty('--u', (sw / W) + 'px');
+  if (vh / vw >= 16 / 9) { H = Math.min(Math.round(W * vh / vw), 400); sw = vw; sh = vw * H / W; }
+  else { H = 320; sh = vh; sw = vh * W / H; }
+  FY = H - 34; C.width = W; C.height = H;
+  stage.style.width = sw + 'px'; stage.style.height = sh + 'px'; stage.style.setProperty('--u', (sw / 144) + 'px');
 }
 addEventListener('resize', layout); layout();
 
@@ -412,19 +381,23 @@ function frame(now) {
   ctx.imageSmoothingEnabled = false;
   ctx.save();
   if (shake > 0 && scene !== 'reveal') ctx.translate(Math.round(Math.sin(t * 70) * 2), 0);
-  bg();
-  if (scene === 'title') sTitle(dt); else if (scene === 'catch') sCatch(dt); else if (scene === 'lift') sLift(dt);
-  else if (scene === 'reveal') sReveal(dt); else sFinal(dt);
-  drawParts(dt); drawSnow(dt);
+  if (scene === 'title') sTitle(dt); else if (scene === 'catch') sCatch(dt); else if (scene === 'stretch') sStretch(dt);
+  else if (scene === 'lift') sLift(dt); else if (scene === 'reveal') sReveal(dt); else if (scene === 'final') sFinal(dt);
+  else { ctx.fillStyle = '#0b0c2a'; ctx.fillRect(0, 0, W, H); }
+  drawParts(dt);
+  if (scene === 'title' || scene === 'catch') drawSnow(dt, 80);
   ctx.restore();
   requestAnimationFrame(frame);
 }
-go('title');
-const dbg = new URLSearchParams(location.search).get('s');
-if (dbg) { go(dbg === 'open' ? 'reveal' : dbg);
-  if (dbg === 'catch') { score = 5; clueIdx = 1; hud(); items = [{ x: 40, y: 80, v: 0, kind: 'heart', w: 0 }, { x: 90, y: 120, v: 0, kind: 'star', w: 0 }, { x: 110, y: 60, v: 0, kind: 'coal', w: 0 }]; spawnT = 99; }
-  if (dbg === 'lift') { reps = 4; liftT = .2; hud(); }
-  if (dbg === 'open') { opened = true; openT = 2; hint(''); $('msgB').innerHTML = TXT.msg + ' <b>♥</b>'; show('msg', true); show('go', true); } }
+function boot() {
+  ready = true; go('title');
+  const dbg = new URLSearchParams(location.search).get('s');
+  if (dbg) { go(dbg === 'open' ? 'reveal' : dbg);
+    if (dbg === 'catch') { score = 4; hud(); items = [{ x: 40, y: 90, v: 0, kind: 'heart', w: 0 }, { x: 110, y: 140, v: 0, kind: 'star', w: 0 }, { x: 140, y: 70, v: 0, kind: 'coal', w: 0 }]; spawnT = 99; }
+    if (dbg === 'stretch') { band.reps = 2; band.drag = true; P.x = 118; hud(); }
+    if (dbg === 'lift') { reps = 7; liftT = 0; hud(); setInterval(() => { liftT = 0; }, 100); }
+    if (dbg === 'open') { opened = true; openT = 3; hint(''); $('msgB').innerHTML = `<b>${TXT.kit}</b><br><br>${TXT.msg} <b>♥</b>`; show('msg', true); show('go', true); } }
+}
 requestAnimationFrame(frame);
 })();
 </script>
